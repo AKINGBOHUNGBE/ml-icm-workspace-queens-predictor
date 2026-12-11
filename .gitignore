@@ -1,0 +1,12 @@
+# System and Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Raw data: too big, and re-downloadable from the source
+workflow/**/output/data/raw/
+
+# Handoff notes are for one session only
+HANDOFF.md
