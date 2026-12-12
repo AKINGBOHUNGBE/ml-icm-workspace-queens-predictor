@@ -28,3 +28,7 @@ _Avoid_: property database, lot file
 **Breezy Point**:
 The private co-op community in ZIP 11697. Its many separate homes sit on three giant tax lots, so **PLUTO** describes the community, not each home.
 _Avoid_: the mega-lots, the co-op lots
+
+**Typical**:
+The median over one- to three-family homes in a ZIP, taken from **PLUTO**. It describes size or assessed value, never sale price.
+_Avoid_: average, normal
