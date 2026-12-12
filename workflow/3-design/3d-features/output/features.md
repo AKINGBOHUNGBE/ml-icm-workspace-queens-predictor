@@ -29,6 +29,20 @@
 - **Caution:** assessed value is someone else's valuation, and it can be out of date.
 - **Revisit if:** one can't be rebuilt at request time in stage 4.
 
+### Sale dates we accept
+
+- **Decision:** 2025 dates only. Any other date gets a clear message: "We can only answer for sale dates in 2025."
+- **Added in the Stage 3 consistency check:** the ZIP median price needs the 12 months of sales before the date, and our files only cover 2024 and 2025.
+- **Options considered:**
+  - Use the latest 12 months we have: works for any date, but the median gets old, and we couldn't show how well it works.
+  - Download newer sales: covers more dates, but there will always be a date past the end of the data.
+- **Why:**
+  - Every 2025 date has its full 12 months of earlier sales, like the sales the model learns from.
+  - A date in 2026 is missing part of its "recent" sales.
+  - A clear message is better than a quietly wrong answer.
+- **Limit:** this shows the method works, but a seller couldn't use it for a future sale until newer sales are added.
+- **Revisit if:** the instructor wants later dates.
+
 ### Excluded because they leak
 
 - `SALE PRICE`, and the sales file's own year built, areas, unit counts, building classes and tax classes. Reasons are in `workflow/2-understand-data/output/data-notes.md`.

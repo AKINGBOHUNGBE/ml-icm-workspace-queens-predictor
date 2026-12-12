@@ -10,8 +10,10 @@
 |---|---|---|
 | ZIP | Left out | Kept as a category |
 | `bldgclass` | One yes/no column for each of the 10 common classes, plus "other" | Kept as a category |
+| `proxcode` (attached or detached) | One yes/no column each for detached, semi-attached and attached | Kept as a category |
 
   - Common classes (50 or more sales in Jan–Jun): `A1`, `A5`, `B3`, `B2`, `A2`, `B1`, `C0`, `A0`, `S2`, `A9`.
+  - **Known peek:** this list counts sales up to June, so the early practice rounds see slightly ahead. We keep it because it only counts sales, never uses the answers, and doesn't touch the locked test.
 - **Options considered:**
   - One column per ZIP: 58 columns, many with few sales.
   - Target encoding (replace ZIP with its share of `1`s): the shares are mostly noise, and it can leak the answer.
@@ -23,6 +25,10 @@
   - Jan–Jun evidence: shares run from 43% to 66% across the 49 ZIPs with 30+ sales, which is no more than chance (chi-square 41.9 on 57 degrees of freedom, all 58 ZIPs).
   - CatBoost can still use ZIP in combinations, such as lot size within a ZIP.
   - Building class does matter: 24% of `A5` against 79% of `C0` are above median.
+- **`proxcode`, added in the Stage 3 consistency check:** 3d chose this feature after 3c closed, so it had no encoding.
+  - Codes: 1 = detached, 2 = semi-attached, 3 = attached, 0 = not available. A `0` gets a no in all three columns.
+  - Using the numbers 1, 2, 3 would tell logistic regression that each step has the same effect. We have no reason to believe that.
+  - It still counts as one feature.
 - **Cost:** logistic regression gets no direct location. 3d can add it another way.
 - **Revisit if:** 3d's location features don't help.
 
@@ -38,6 +44,20 @@
   - The log stops a few giant lots pulling the weights around.
   - CatBoost only asks "is it bigger than X?", so neither changes its answers.
 - **Jan–Jun skew, before and after the log:** lot area 2.86 → 0.38, building area 1.46 → 0.35, assessed value 1.74 → 0.16. The last two ignore zeros.
+- **Which features get the log, added in the Stage 3 consistency check:** the line above tested raw sizes, but 3d switched to sizes compared with the ZIP. So we checked the seven number features from 3d (Jan–Jun 2025, blanks skipped):
+
+| Feature | Skew now | After log | Log? |
+|---|---|---|---|
+| Lot size vs ZIP | 2.82 | 0.11 | Yes |
+| Floor area per home | 2.78 | 0.42 | Yes |
+| Assessed value vs ZIP | 1.85 | −0.18 | Yes |
+| Building size vs ZIP | 1.48 | 0.22 | Yes |
+| ZIP median price | 0.55 | 0.17 | No, already mild |
+| Floors | −0.21 | −1.13 | No, the log makes it worse |
+| Building age | −1.33 | −3.74 | No, the log makes it worse |
+
+  - Building age stays a bit lopsided. Most homes are old and a few are very new, and the log stretches small values out.
+  - All seven still go through `StandardScaler`.
 - **Normality:** neither model needs bell-shaped features. The log is for skew, not for normality.
 - **No peeking:** the average and spread come from each round's training months only.
 - **Depends on outliers:** a log can't take `0`. 17 Jan–Jun rows have a building area of `0`.
