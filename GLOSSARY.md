@@ -20,3 +20,11 @@ _Avoid_: lookback, history period
 **Above median**:
 A price strictly higher than the median of the **eligible sales** in the same PLUTO ZIP during the **comparison window**. A price equal to the median is not above it.
 _Avoid_: expensive, high-priced
+
+**PLUTO**:
+New York City's public table of tax lots, with one row per lot: its address, ZIP, size, building and year built. We always mean version 24v2, released before the 2025 sales we predict.
+_Avoid_: property database, lot file
+
+**Breezy Point**:
+The private co-op community in ZIP 11697. Its many separate homes sit on three giant tax lots, so **PLUTO** describes the community, not each home.
+_Avoid_: the mega-lots, the co-op lots
