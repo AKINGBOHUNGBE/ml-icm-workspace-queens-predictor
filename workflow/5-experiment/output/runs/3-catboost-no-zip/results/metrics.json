@@ -1,0 +1,76 @@
+{
+  "run": "3-catboost-no-zip",
+  "brier": 0.18484,
+  "brier_spread": 0.00387,
+  "auc": 0.7896,
+  "always_the_share_brier": 0.24784,
+  "versions_tried": 1,
+  "settings": {},
+  "selection": null,
+  "rounds": [
+    {
+      "test_month": 3,
+      "brier": 0.18859,
+      "auc": 0.785,
+      "features": [
+        "building_size_vs_zip",
+        "lot_size_vs_zip",
+        "assessed_value_vs_zip",
+        "building_class",
+        "building_age",
+        "floors",
+        "floor_area_per_home",
+        "attachment",
+        "zip_median_price"
+      ]
+    },
+    {
+      "test_month": 4,
+      "brier": 0.18706,
+      "auc": 0.7808,
+      "features": [
+        "building_size_vs_zip",
+        "lot_size_vs_zip",
+        "assessed_value_vs_zip",
+        "building_class",
+        "building_age",
+        "floors",
+        "floor_area_per_home",
+        "attachment",
+        "zip_median_price"
+      ]
+    },
+    {
+      "test_month": 5,
+      "brier": 0.17846,
+      "auc": 0.8008,
+      "features": [
+        "building_size_vs_zip",
+        "lot_size_vs_zip",
+        "assessed_value_vs_zip",
+        "building_class",
+        "building_age",
+        "floors",
+        "floor_area_per_home",
+        "attachment",
+        "zip_median_price"
+      ]
+    },
+    {
+      "test_month": 6,
+      "brier": 0.18526,
+      "auc": 0.792,
+      "features": [
+        "building_size_vs_zip",
+        "lot_size_vs_zip",
+        "assessed_value_vs_zip",
+        "building_class",
+        "building_age",
+        "floors",
+        "floor_area_per_home",
+        "attachment",
+        "zip_median_price"
+      ]
+    }
+  ]
+}

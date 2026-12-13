@@ -1,0 +1,11 @@
+feature,brier_increase
+assessed_value_vs_zip,0.03693
+building_size_vs_zip,0.01148
+lot_size_vs_zip,0.00972
+building_class,0.00352
+attachment,0.00264
+building_age,0.00212
+floors,0.00129
+zip,0.00078
+zip_median_price,0.00067
+floor_area_per_home,0.00043

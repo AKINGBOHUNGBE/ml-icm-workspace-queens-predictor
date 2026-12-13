@@ -1,0 +1,16 @@
+question: How much do better settings help?
+compared_with: 4b-catboost-fewer, the version with 7 features
+prediction: "Yes, CatBoost wins"   # written by the human before the run
+
+model: catboost
+features: [building_size_vs_zip, lot_size_vs_zip, assessed_value_vs_zip, building_class, building_age,
+           floors, floor_area_per_home, attachment, zip_median_price]
+selection: {keep: 7, overlap_limit: 0.9}
+tuning:
+  tries: 50
+  search:
+    iterations: {low: 100, high: 1000}                # number of trees
+    depth: {low: 3, high: 8}
+    learning_rate: {low: 0.01, high: 0.3, log: true}
+    l2_leaf_reg: {low: 1.0, high: 30.0, log: true}    # penalty
+seed: 42

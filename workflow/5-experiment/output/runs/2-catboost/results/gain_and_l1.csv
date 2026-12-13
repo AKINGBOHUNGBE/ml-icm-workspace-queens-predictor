@@ -1,0 +1,11 @@
+feature,catboost_gain,l1_weight
+assessed_value_vs_zip,16.3265,0.253
+lot_size_vs_zip,12.5962,0.3733
+building_size_vs_zip,12.5501,0.7643
+zip,12.3336,
+building_class,11.5318,0.4052
+attachment,8.1484,0.0
+zip_median_price,7.7475,0.01
+building_age,7.3845,0.101
+floor_area_per_home,7.2453,0.1029
+floors,4.136,0.0

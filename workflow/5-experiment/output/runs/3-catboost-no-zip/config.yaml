@@ -1,0 +1,9 @@
+question: Does ZIP add anything once we've divided by it?
+compared_with: 2-catboost
+prediction: "Almost no difference"   # written by the human before the run
+
+model: catboost
+features: [building_size_vs_zip, lot_size_vs_zip, assessed_value_vs_zip, building_class, building_age,
+           floors, floor_area_per_home, attachment, zip_median_price]
+settings: {}   # same as run 2
+seed: 42

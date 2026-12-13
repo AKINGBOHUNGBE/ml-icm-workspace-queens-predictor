@@ -1,0 +1,6 @@
+feature,brier_increase
+building_size_vs_zip,0.03768
+lot_size_vs_zip,0.01421
+building_class,0.00753
+assessed_value_vs_zip,0.00664
+zip_median_price,0.00049

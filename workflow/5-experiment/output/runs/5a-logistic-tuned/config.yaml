@@ -1,0 +1,14 @@
+question: How much do better settings help?
+compared_with: 4a-logistic-fewer, the version with 4 features
+prediction: "Yes, CatBoost wins"   # written by the human before the run
+
+model: logistic
+features: [building_size_vs_zip, lot_size_vs_zip, assessed_value_vs_zip, building_class, building_age,
+           floors, floor_area_per_home, attachment, zip_median_price]
+selection: {keep: 4, overlap_limit: 0.9}
+tuning:
+  tries: 20
+  search:
+    alpha: {low: 0.01, high: 1000.0, log: true}   # penalty strength
+    l1_ratio: {choices: [0, 1]}                   # penalty type: 0 = L2, 1 = L1
+seed: 42

@@ -1,0 +1,7 @@
+question: What score do we have to beat?
+compared_with: always answering the overall share of 1s
+prediction: "Logistic beats the rule"   # written by the human before the run
+
+model: home_type
+features: [building_class]
+seed: 42

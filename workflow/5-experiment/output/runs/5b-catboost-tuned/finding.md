@@ -1,0 +1,1 @@
+Tuning improved CatBoost by 0.0028 (0.1864 to 0.1836). It beats tuned logistic regression (4 features) by 0.0067 and wins all four rounds, as predicted, so it clears our 0.005 bar. Against logistic regression with all 9 features (run 1) the gap is 0.0049, just under it.

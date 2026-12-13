@@ -1,0 +1,9 @@
+question: Is the more complex model worth it?
+compared_with: 1-logistic
+prediction: "Yes, CatBoost wins"   # written by the human before the run
+
+model: catboost
+features: [building_size_vs_zip, lot_size_vs_zip, assessed_value_vs_zip, building_class, building_age,
+           floors, floor_area_per_home, attachment, zip_median_price, zip]
+settings: {}   # CatBoost's own standard settings
+seed: 42

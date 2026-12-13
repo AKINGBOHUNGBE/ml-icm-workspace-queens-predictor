@@ -1,0 +1,14 @@
+question: Can we drop some features without hurting the score?
+compared_with: 3-catboost-no-zip
+prediction: "It might actually be better to have fewer features, since some of them might be redundant"   # written by the human before the run
+
+model: catboost
+features: [building_size_vs_zip, lot_size_vs_zip, assessed_value_vs_zip, building_class, building_age,
+           floors, floor_area_per_home, attachment, zip_median_price]
+settings: {}   # same as run 3
+selections:
+  - {keep: 7, overlap_limit: 0.9}
+  - {keep: 7, overlap_limit: 0.7}
+  - {keep: 4, overlap_limit: 0.9}
+  - {keep: 4, overlap_limit: 0.7}
+seed: 42

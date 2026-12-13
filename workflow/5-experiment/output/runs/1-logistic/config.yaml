@@ -1,0 +1,9 @@
+question: Does a simple model beat the home-type rule?
+compared_with: 0-home-type
+prediction: "Logistic beats the rule"   # written by the human before the run
+
+model: logistic
+features: [building_size_vs_zip, lot_size_vs_zip, assessed_value_vs_zip, building_class, building_age,
+           floors, floor_area_per_home, attachment, zip_median_price]
+settings: {alpha: 1.0, l1_ratio: 0}   # standard: L2 penalty, strength 1
+seed: 42

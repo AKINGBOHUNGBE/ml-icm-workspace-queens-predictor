@@ -1,0 +1,44 @@
+{
+  "run": "0-home-type",
+  "brier": 0.23105,
+  "brier_spread": 0.00369,
+  "auc": 0.6337,
+  "always_the_share_brier": 0.24784,
+  "versions_tried": 1,
+  "settings": {},
+  "selection": null,
+  "rounds": [
+    {
+      "test_month": 3,
+      "brier": 0.23146,
+      "auc": 0.6327,
+      "features": [
+        "building_class"
+      ]
+    },
+    {
+      "test_month": 4,
+      "brier": 0.22886,
+      "auc": 0.6428,
+      "features": [
+        "building_class"
+      ]
+    },
+    {
+      "test_month": 5,
+      "brier": 0.23683,
+      "auc": 0.61,
+      "features": [
+        "building_class"
+      ]
+    },
+    {
+      "test_month": 6,
+      "brier": 0.22703,
+      "auc": 0.6493,
+      "features": [
+        "building_class"
+      ]
+    }
+  ]
+}

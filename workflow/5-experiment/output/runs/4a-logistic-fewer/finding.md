@@ -1,0 +1,1 @@
+Fewer features scored slightly worse, not better. But keeping 4 (overlap limit 0.9) costs only 0.0018 against all 9, well under our 0.005 bar. Forcing out building size or assessed value (limit 0.7) costs 0.0060, so that pair isn't redundant.

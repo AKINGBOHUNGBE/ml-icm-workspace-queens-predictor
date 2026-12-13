@@ -1,0 +1,1 @@
+Fewer features scored slightly worse, not better. Keeping 7 (overlap limit 0.9) costs 0.0015 against all 9, under our bar. Keeping 4 costs 0.0051 and loses all four rounds, so that's too few for CatBoost.
