@@ -1,0 +1,28 @@
+{
+  "prediction_before_scoring": "A bit worse",
+  "model_version": "1.0.0",
+  "rows": 4120,
+  "share_of_ones": 0.5308,
+  "scores": {
+    "model": {
+      "brier": 0.17731,
+      "auc": 0.8092
+    },
+    "home_type_rule": {
+      "brier": 0.2329,
+      "auc": 0.6291
+    },
+    "always_the_share": {
+      "brier": 0.24915,
+      "auc": 0.5
+    }
+  },
+  "by_month": {
+    "7": 0.17115,
+    "8": 0.17475,
+    "9": 0.18042,
+    "10": 0.16837,
+    "11": 0.1917,
+    "12": 0.17946
+  }
+}

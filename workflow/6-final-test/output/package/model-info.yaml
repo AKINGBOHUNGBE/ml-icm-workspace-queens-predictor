@@ -1,0 +1,34 @@
+model_version: 1.0.0
+model: CatBoost classifier
+model_file: model.cbm
+predicts: chance that a home sells above the median of its ZIP's last 12 months of
+  sales
+trained_on:
+  from: '2025-01-01'
+  to: '2025-06-30'
+  rows: 3723
+pluto_version: 24v2
+features_in_order:
+- assessed_value_vs_zip
+- building_size_vs_zip
+- lot_size_vs_zip
+- zip_median_price
+- floor_area_per_home
+- building_class
+- building_age
+category_features:
+- building_class
+decision_threshold: 0.5
+minimum_comparison_sales: 20
+unsupported_zips:
+- 11697
+settings:
+  iterations: 618
+  depth: 8
+  learning_rate: 0.010826647738511911
+  l2_leaf_reg: 18.301338711443744
+seed: 42
+libraries:
+  python: '3.12'
+  catboost: 1.2.10
+  pandas: 3.1.2

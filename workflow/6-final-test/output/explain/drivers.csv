@@ -1,0 +1,8 @@
+feature,brier_increase_when_scrambled,average_shap_size,push_when_low,push_when_high
+assessed_value_vs_zip,0.0377,0.5245,-0.8946,0.7252
+building_size_vs_zip,0.0124,0.3281,-0.5895,0.4045
+building_class,0.0062,0.2704,,
+lot_size_vs_zip,0.0105,0.2675,-0.4918,0.4047
+building_age,0.0037,0.1066,0.117,-0.1048
+zip_median_price,0.0028,0.0777,0.0365,-0.0693
+floor_area_per_home,-0.0003,0.0494,-0.0569,0.0304

@@ -1,0 +1,9 @@
+feature,value,push
+starting point,,0.143
+assessed_value_vs_zip,0.8860257680872151,-0.282
+building_size_vs_zip,0.6335403726708074,-0.662
+lot_size_vs_zip,0.8298755186721992,-0.031
+zip_median_price,998000.0,-0.169
+floor_area_per_home,1224.0,0.019
+building_class,A5,-0.628
+building_age,80,-0.045

@@ -1,0 +1,8 @@
+feature,psi,typical_jan_jun,typical_jul_dec
+zip_median_price,0.2589,879000.0,920000.0
+floor_area_per_home,0.0086,1200.0,1200.0
+lot_size_vs_zip,0.0081,1.0,1.0
+building_age,0.007,90.0,90.0
+building_class,0.0055,A1,A1
+building_size_vs_zip,0.0055,0.9772727272727273,0.9689276168657612
+assessed_value_vs_zip,0.0036,0.9809236947791165,0.9829520920836894
