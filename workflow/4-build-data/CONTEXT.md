@@ -35,6 +35,13 @@ never:
 next: 5-experiment
 ```
 
+## Lesson from Stage 7
+
+- **Check every record against data rules here, not only at serving.** Stage 4 only filtered what was in scope. Stage 7 added rules such as "year built from 1600 to 2025".
+- If serving rejects a record that training used, the two build different features, and predictions change without any error.
+- It happened: a "from 1800" rule rejected a home built in 1729. That changed ZIP 11370's typical lot size, and the example prediction moved from 0.1603 to 0.1611. The parity check caught it.
+- **Better design:** one shared set of rules, used by training and serving. Here, a Stage 7 test proves the rules remove nothing training used.
+
 ## Why this stage exists
 - Garbage in, garbage out: prove the data is right before any model sees it.
 - The feature module is the one recipe that training and serving will share.

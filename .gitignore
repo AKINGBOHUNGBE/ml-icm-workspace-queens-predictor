@@ -10,3 +10,7 @@ workflow/**/output/data/raw/
 
 # Handoff notes are for one session only
 HANDOFF.md
+
+# Half-written import files
+workflow/7-serve/output/app/data/.*.part
+.pytest_cache/

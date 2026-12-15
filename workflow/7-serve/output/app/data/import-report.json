@@ -1,0 +1,10 @@
+{
+  "lots_read": 324698,
+  "lots_clean": 323990,
+  "lots_rejected": 708,
+  "sales_read": 52266,
+  "sales_rejected": 5,
+  "eligible_sales": 15559,
+  "eligible_sales_2025": 7908,
+  "zips_with_typical_sizes": 62
+}

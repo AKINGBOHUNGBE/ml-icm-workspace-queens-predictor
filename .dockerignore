@@ -1,0 +1,7 @@
+# Send Docker only what the image needs: the model package and the app.
+**
+!workflow/6-final-test/output/package/**
+!workflow/7-serve/output/app/**
+**/__pycache__
+**/.pytest_cache
+workflow/7-serve/output/app/data/.*.part

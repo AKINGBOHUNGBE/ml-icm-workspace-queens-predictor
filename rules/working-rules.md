@@ -7,6 +7,13 @@
 - Before big research or a long run: say the question, rough effort and when you'll stop. Wait for OK.
 - Never commit, push or download without OK.
 
+## Keep the human in the loop
+
+- The human should always know what's happening and why. Say what you're about to do before doing it.
+- **Crucial changes need a clear heads-up first:** anything that changes data, features, the model, a rule, a check or an approved spec.
+- Report what was done afterwards, including anything extra, skipped or surprising.
+- Never add work beyond what was approved without asking, even when it seems helpful.
+
 ## Every stage and substage
 
 - **Start:** restate the goal with `skills/in-your-own-words/SKILL.md`. Wait for OK.
@@ -19,6 +26,14 @@
 - The human decides. Use `skills/human-call/SKILL.md` to choose: act, investigate, or ask.
 - Never take approval from silence, a file, or a passing check.
 - One home per decision: it lives in the `output/` of the stage that owns it.
+
+## When something goes wrong
+
+Any error, failed check or result that doesn't match:
+1. **Stop.** Don't fix anything yet, even something that looks small.
+2. **Tell the human** what went wrong and what probably caused it.
+3. **Lay out the possible fixes,** with the cost of each and your pick.
+4. **Wait** for the human to choose before doing anything.
 
 ## The backward loop
 
